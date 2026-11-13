@@ -1,0 +1,53 @@
+train metrics
+precision for lgb
+
+
+
+For 12, 12
+
+Avg val NDCG : 0.06 and for lgb : 0.65
+add fd:
+Avg val NDCG : 0.06 and for lgb : 0.68
+add xP:
+Avg val NDCG : 0.06 and for lgb : 0.70
+add price:
+Avg val NDCG : 0.06 and for lgb : 0.74
+
+Mutual information:
+total_points_so_far        0.487018
+form                       0.474375
+value                      0.182894
+next_fixture_difficulty    0.007755 (less useful on it's own)
+
+For 6,12
+
+lgb : 0.74
+
+Mutual information:
+form                       0.546085
+total_points_so_far        0.519521
+value                      0.172203
+next_fixture_difficulty    0.008088
+
+for 9,10
+
+lgb : 0.68
+
+----
+
+todo
+
+next gw : califori with arujio i think, use xP for captain
+dbug : why is solanke ranked so high?
+also, tavernier vs gonzalez ... slight fd difference ... major rank change ... major variables are form and tp
+
+github connect
+optimize # future gws
+
+xP - worse ndcg at gw 8
+form exp wtd
+how does form vary across the season?
+
+
+basline xP : 0.72
+ranker : 0.77

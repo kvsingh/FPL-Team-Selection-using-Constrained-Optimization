@@ -1,0 +1,16 @@
+pick_slot,player_id,player_name_from_id_list,ranked_players_rank,ranked_player_name,club_name,position_name,next_fixture_difficulty,previous_fixture_difficulty,ranker_score,is_captain,is_vice_captain,is_bench
+1,1,David Raya Martín,42,David Raya,Arsenal,GKP,3.125,3.111111111111111,0.3201376149154979,False,True,False
+2,388,Marc Guéhi,116,Marc Guéhi,Man City,DEF,2.9375,2.888888888888889,-0.5750817597108911,False,False,False
+3,229,James Tarkowski,105,James Tarkowski,Everton,DEF,3.125,3.2222222222222223,-0.5085504766517053,False,False,False
+4,87,Kristoffer Ajer,82,Kristoffer Ajer,Brentford,DEF,3.1875,3.111111111111111,-0.3135847084990307,False,False,False
+5,40,Morgan Rogers,5,Morgan Rogers,Chelsea,MID,3.1875,3.111111111111111,0.7010286031753632,False,False,False
+6,483,Dan Ndoye,62,Dan Ndoye,Nott'm Forest,MID,3.0,3.0,-0.0967793838685789,False,False,False
+7,427,Bryan Mbeumo,10,Bryan Mbeumo,Man Utd,MID,3.125,3.0,0.6565472478222368,False,False,False
+8,154,Cole Palmer,27,Cole Palmer,Chelsea,MID,3.1875,3.111111111111111,0.5086423120068564,True,False,False
+9,124,Pascal Groß,107,Pascal Groß,Brighton,MID,3.0,3.333333333333333,-0.5085504766517053,False,False,False
+10,379,Alexander Isak,2,Alexander Isak,Liverpool,FWD,2.9375,2.888888888888889,0.7330406697409465,False,False,False
+11,138,Charalampos Kostoulas,57,Charalampos Kostoulas,Brighton,FWD,3.0,3.333333333333333,0.0225660892472948,False,False,False
+12,58,Fraser Forster,463,Fraser Forster,Bournemouth,GKP,3.0625,3.333333333333333,-0.987251414186028,False,False,True
+13,182,Aurèle Amenda,397,Aurèle Amenda,Coventry City,DEF,2.9375,2.888888888888889,-0.9509430801317864,False,False,True
+14,4,Gabriel dos Santos Magalhães,9,Gabriel Gabriel,Arsenal,DEF,3.125,3.111111111111111,0.6607167622254255,False,False,True
+15,169,Shumaira Mheuka,524,Shumaira Mheuka,Chelsea,FWD,3.1875,3.111111111111111,-0.987251414186028,False,False,True

@@ -1,0 +1,16 @@
+pick_slot,player_id,player_name_from_id_list,ranked_players_rank,ranked_player_name,club_name,position_name,next_fixture_difficulty,previous_fixture_difficulty,ranker_score,is_captain,is_vice_captain,is_bench
+1,1,David Raya Martín,43,David Raya,Arsenal,GKP,3.1666666666666665,3.0,0.3201376149154979,False,True,False
+2,4,Gabriel dos Santos Magalhães,9,Gabriel Gabriel,Arsenal,DEF,3.1666666666666665,3.0,0.6607167622254255,False,False,False
+3,8,Riccardo Calafiori,42,Riccardo Calafiori,Arsenal,DEF,3.1666666666666665,3.0,0.3808901316915751,False,False,False
+4,356,Virgil van Dijk,25,Virgil Virgil,Liverpool,DEF,2.833333333333333,3.25,0.5254304118694176,False,False,False
+5,156,Pedro Lomba Neto,20,Pedro Neto,Chelsea,MID,3.1666666666666665,3.375,0.5684215165308948,False,False,False
+6,53,Johan Manzambi,18,Johan Manzambi,Aston Villa,MID,2.333333333333333,3.25,0.584865535308885,False,False,False
+7,236,Kiernan Dewsbury-Hall,21,Kiernan Dewsbury-Hall,Everton,MID,3.1666666666666665,3.125,0.5658849616649122,False,False,False
+8,68,Marcus Tavernier,29,Marcus Tavernier,Bournemouth,MID,3.1666666666666665,3.375,0.5110837348720809,False,False,False
+9,166,Nicolas Jackson,19,Nicolas N.Jackson,Aston Villa,FWD,2.333333333333333,3.25,0.57067496188423,False,False,False
+10,411,Erling Haaland,1,Erling Haaland,Man City,FWD,3.333333333333333,2.625,0.9560059323089668,True,False,False
+11,79,Francisco Evanilson de Lima Barbosa,31,Francisco Evanilson Evanilson,Bournemouth,FWD,3.1666666666666665,3.375,0.4986208558220993,False,False,False
+12,58,Fraser Forster,611,Fraser Forster,Bournemouth,GKP,3.1666666666666665,3.375,-0.987251414186028,False,False,True
+13,182,Aurèle Amenda,394,Aurèle Amenda,Coventry City,DEF,2.6666666666666665,3.25,-0.9509430801317864,False,False,True
+14,214,Daichi Kamada,133,Daichi Kamada,Crystal Palace,MID,3.0,3.125,-0.6059482360979944,False,False,True
+15,388,Marc Guéhi,117,Marc Guéhi,Man City,DEF,3.333333333333333,2.625,-0.5750817597108911,False,False,True
