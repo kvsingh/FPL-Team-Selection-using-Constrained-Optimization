@@ -35,19 +35,34 @@ lgb : 0.68
 
 ----
 
+for week to week transfers, predict rank for next gw only
+
+0.56                    0.55 (add team only)
+0.57 (add xP)
+0.59 (add team)
+0.60 (add xGI)
+0.58 (after hyper, not above feats)
+
+final for now : team+xGI+hyper (0.57)
++exp_wtd (0.62)
+----
+
 todo
 
-next gw : califori with arujio i think, use xP for captain
+why is xgi nans but not form and all
+
+next gw : califori with arujio i think
+
 dbug : why is solanke ranked so high?
 also, tavernier vs gonzalez ... slight fd difference ... major rank change ... major variables are form and tp
 
-github connect
 optimize # future gws
-
 xP - worse ndcg at gw 8
-form exp wtd
 how does form vary across the season?
-
 
 basline xP : 0.72
 ranker : 0.77
+
+add team 
+
+0.78
