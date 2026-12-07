@@ -14,6 +14,8 @@ The ranking model is trained on the previous season's data. It utilizes the foll
 * Price
 * Form
 * Total Points so far
+* Team league position after the wildcard gameweek
+* Team's final league position from the previous season
 
 ## Data Used
 
