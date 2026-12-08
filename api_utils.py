@@ -1,5 +1,5 @@
 from itertools import repeat
-
+import pandas as pd
 import kagglehub
 import os
 import shutil
@@ -50,7 +50,7 @@ def get_current_gw_stats(num_gws_before_wildcard, data_dir):
 
     return new_file
 
-def update_fixture_difficulty(rank_players, num_gws_before_wildcard):
+def update_fixture_difficulty(rank_players, num_gws_before_wildcard, num_future_gws):
 
     team_mapping = pd.read_csv('data/fpl_team_mapping.csv')
     team_id_to_club = team_mapping.set_index('team_id')['club_name']

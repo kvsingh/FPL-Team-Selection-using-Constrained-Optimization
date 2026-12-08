@@ -194,7 +194,8 @@ def get_historical_data(num_gws_before_wildcard, num_future_gws, form_min_period
 
     return df_players
 
-def get_inference_features(rank_players, player_xgi_records, num_gws_before_wildcard, team_categories, position_categories):
+def get_inference_features(rank_players, player_xgi_records, num_gws_before_wildcard, team_categories, 
+                           position_categories, fixtures, current_fixture_teams, last_season):
     
     player_xgi_history = pd.DataFrame(player_xgi_records)
     player_xgi_history['expected_goal_involvements'] = pd.to_numeric(
@@ -218,26 +219,27 @@ def get_inference_features(rank_players, player_xgi_records, num_gws_before_wild
         rank_players['club_name'], categories=team_categories
     )
 
-    current_team_positions = get_team_positions(
-    fixtures, current_fixture_teams, num_gws_before_wildcard
-    ).set_index('team')['position']
-    last_season = df_players['season'].max()
-    last_season_positions = get_team_positions(
-        pd.read_csv(f'data/fixtures/fixtures_{last_season}.csv'),
-        pd.read_csv(f'data/gw_level/merged_gw_{last_season}.csv')
-    ).set_index('team')['position']
-    rank_players['team_position_after_gw'] = rank_players['club_name'].map(
-        current_team_positions
-    )
-    rank_players['last_season_position'] = rank_players['club_name'].map(
-        last_season_positions
-    )
+    # current_team_positions = get_team_positions(
+    # fixtures, current_fixture_teams, num_gws_before_wildcard
+    # ).set_index('team')['position']
+
+    # last_season_positions = get_team_positions(
+    #     pd.read_csv(f'data/fixtures/fixtures_{last_season}.csv'),
+    #     pd.read_csv(f'data/gw_level/merged_gw_{last_season}.csv')
+    # ).set_index('team')['position']
+
+    # rank_players['team_position_after_gw'] = rank_players['club_name'].map(
+    #     current_team_positions
+    # )
+    # rank_players['last_season_position'] = rank_players['club_name'].map(
+    #     last_season_positions
+    # )
 
     return rank_players
 
 def map_and_merge_picks(picks):
 
-    player_idlist = pd.read_csv("player_idlist.csv")
+    player_idlist = pd.read_csv("data/player_idlist.csv")
     player_idlist['player_name_from_id_list'] = (
         player_idlist['first_name'].fillna('') + ' ' + player_idlist['second_name'].fillna('')
     ).str.strip()
@@ -260,6 +262,7 @@ def map_and_merge_picks(picks):
         156: 'Pedro Neto',
         166: 'Nicolas N.Jackson',
         79: 'Francisco Evanilson Evanilson',
+        496: 'Antonín Kinsky'
     }
 
     picks['ranked_player_name'] = picks['player_id'].map(rank_name_overrides).fillna(

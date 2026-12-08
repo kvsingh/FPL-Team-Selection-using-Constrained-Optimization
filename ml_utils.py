@@ -180,7 +180,16 @@ def lgb_ranker(X_train, X_val, y_train, y_val, rank_feature_cols, hyperparameter
     #print(f'Validation NDCG@10: {val_ndcg_at_10:.4f}')
     return val_ndcg_at_10, ranker
 
-def preprocessing(X_train, X_val, features):
+def preprocess_players_gw_data(rank_players, feature_cols):
+    
+    rank_features = rank_players[feature_cols].copy()
+    numeric_feature_cols = [col for col in feature_cols if col not in ['position', 'team']]
+    rank_features[numeric_feature_cols] = rank_features[numeric_feature_cols].apply(pd.to_numeric, errors='coerce')
+    rank_features[numeric_feature_cols] = rank_features[numeric_feature_cols].fillna(rank_features[numeric_feature_cols].median())
+    
+    return rank_features
+
+def preprocessing_old(X_train, X_val, features):
     means = {}
     stds = {}
     for col in features:
