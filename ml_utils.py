@@ -198,11 +198,11 @@ def preprocessing_old(X_train, X_val, features):
         X_train[col + '_norm'] = (X_train[col] - means[col])/stds[col]
         X_val[col + '_norm'] = (X_val[col] - means[col])/stds[col]
     
-    X_train['metric'] = X_train['total_points_so_far_norm'] * X_train['form_norm'].max() + X_train['form_norm'] * X_train['total_points_so_far_norm'].max()
-    X_val['metric'] = X_val['total_points_so_far_norm'] * X_train['form_norm'].max() + X_val['form_norm'] * X_train['total_points_so_far_norm'].max()
+    # X_train['metric'] = X_train['total_points_so_far_norm'] * X_train['form_norm'].max() + X_train['form_norm'] * X_train['total_points_so_far_norm'].max()
+    # X_val['metric'] = X_val['total_points_so_far_norm'] * X_train['form_norm'].max() + X_val['form_norm'] * X_train['total_points_so_far_norm'].max()
     
-    for df_foo in [X_train, X_val]:
-        df_foo['rank_metric_base'] = df_foo['metric'].rank(ascending=False).astype(int)
+    # for df_foo in [X_train, X_val]:
+    #     df_foo['rank_metric_base'] = df_foo['metric'].rank(ascending=False).astype(int)
 
     return X_train, X_val
     

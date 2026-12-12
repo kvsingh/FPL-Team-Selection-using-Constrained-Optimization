@@ -119,7 +119,8 @@ def get_historical_data(num_gws_before_wildcard, num_future_gws, form_min_period
 
     player_season = ['season', 'name']
     df_gw['total_points_so_far'] = df_gw.groupby(player_season)['total_points'].cumsum()
-
+    df_gw["log_total_points_so_far"] = np.log(df_gw["total_points_so_far"])
+    
     for col in ['total_points', 'xP', 'expected_goal_involvements']:
         min_periods = form_min_periods if col == 'total_points' else 6
         #min_periods = 1
@@ -130,14 +131,16 @@ def get_historical_data(num_gws_before_wildcard, num_future_gws, form_min_period
     df_gw.drop(columns=['xP'], inplace=True)
     #df_gw.rename(columns={'total_points_last6': 'form', 'xP_last6': 'xP', 'expected_goal_involvements_last6': 'xGI'}, inplace=True)
     df_gw.rename(columns={'total_points_last6': 'form', 'xP_last6': 'xP', 'expected_goal_involvements': 'xGI'}, inplace=True)
-    
+    df_gw['log_form'] = np.log(df_gw["form"])
+        
     #Get a single dataframe containing form, total_points for each player and average points in remaining games
     future = df_gw[(df_gw["GW"] >= num_gws_before_wildcard+1) & (df_gw["GW"] <= num_gws_before_wildcard+num_future_gws)]
     prev = df_gw[df_gw["GW"] <= num_gws_before_wildcard]
 
     df_players = df_gw[df_gw["GW"] == num_gws_before_wildcard].copy()
 
-    print (df_players.columns)
+    #print (df_players.columns)
+    
     #prev[prev['season']=="25_26"].to_csv(f'data/processed/prev_{num_gws_before_wildcard}.csv', index=False)
     df_foo = prev[prev['season']=="25_26"]
     #print (len(df_foo[['name', 'GW']].drop_duplicates()))
